@@ -1,0 +1,1 @@
+1) DRY - https://chatgpt.com/share/6a34fcd6-304c-83ee-823d-a9acef32d731 
